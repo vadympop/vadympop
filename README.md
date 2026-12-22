@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&text=Hi!%20I'm%20Vadym&section=header&reversal=true&textBg=false&fontAlignY=84" width="100%"/>
 
 <img width="50%" align="right" src="https://gh-readme-stats-eta-ten.vercel.app/api?username=vadympop&show_icons=true&theme=onedark&count_private=true&include_all_commits=true"/>
-<img width="50%" align="right" src="https://gh-readme-stats-eta-ten.vercel.app/api/wakatime?username=vadym__pp00&theme=onedark"/>
+<img width="50%" align="right" src="https://gh-readme-stats-eta-ten.vercel.app/api/wakatime?username=vadym__pp00&theme=onedark&layout=compact"/>
 <img width="50%" height="200px" align="right" src="https://gh-readme-stats-eta-ten.vercel.app/api/top-langs/?username=vadympop&theme=onedark&count_private=true&include_all_commits=true&exclude_repo=IAU-DataScience&layout=compact"/>
 
 ## About me
